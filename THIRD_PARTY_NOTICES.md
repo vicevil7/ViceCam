@@ -1,6 +1,6 @@
 # Dependencias y revisión de licencias
 
-Revisión documental: 2026-12-06. No constituye dictamen jurídico ni verifica las licencias exactas de cada paquete instalado. El ZIP contiene código y documentación de ViceCam, no ejecutables de terceros, firmware de cámaras, librerías P2P ni imágenes Docker. Las dependencias se instalan de sus proveedores por separado. Verificar la licencia de la versión realmente instalada, sus componentes y condiciones de uso; no redistribuir artefactos binarios sin completar esa revisión.
+Revisión documental: 2026-12-06. No constituye dictamen jurídico ni verifica las licencias exactas de cada paquete instalado. El código de ViceCam, no contiene ejecutables de terceros, firmware de cámaras, librerías P2P ni imágenes Docker. Las dependencias se instalan de sus proveedores por separado. Verificar la licencia de la versión realmente instalada, sus componentes y condiciones de uso.
 
 | Dependencia | Uso | Licencia/condiciones de referencia |
 |---|---|---|
@@ -18,18 +18,11 @@ Revisión documental: 2026-12-06. No constituye dictamen jurídico ni verifica l
 
 ## Procedencia del código propio
 
-Los fuentes provienen de la exportación del desarrollo y han sido adaptados para configuración genérica. Se observaron importaciones Python de biblioteca estándar y módulos propios, C# con bibliotecas .NET, HTML/CSS/JS interno y XML de reglas. Esto no demuestra por sí solo la titularidad o ausencia de fragmentos derivados de terceros. Confirmar origen de código, pruebas y documentación antes de conceder licencia. No se incluye firmware ni JavaScript del fabricante; se conserva un hash de compatibilidad y se consulta el firmware del NVR autorizado en ejecución.
-
-CloudEdge y motor P2P excluidos: condiciones de distribución no verificadas. No descargar ni copiar automáticamente sus binarios. Ramas de compatibilidad no alcanzables en C# no constituyen soporte disponible.
+Los fuentes provienen de una exportación del desarrollo original, que han sido adaptados para configuración genérica. Se observaron importaciones Python de biblioteca estándar y módulos propios, C# con bibliotecas .NET, HTML/CSS/JS interno y XML de reglas. No se incluye firmware ni JavaScript del fabricante  y se consulta el firmware del NVR autorizado en ejecución.
 
 ## Licencia de ViceCam
 
 MIT, aprobada para el código propio del proyecto el 2026-12-06. Véase `LICENSE` y el texto de referencia https://opensource.org/license/mit . Esta elección no extiende derechos sobre dependencias, marcas o material ajeno. Sigue siendo necesario confirmar la procedencia y titularidad de todo el material antes de distribuirlo públicamente; la revisión textual no acredita derechos de terceros.
-
-## Versiones pendientes
-
-Registrar en laboratorio versiones efectivas de Python, FFmpeg (`-version` y `-buildconf`), OpenSSH, Docker, Compose, systemd, Tailscale, .NET y Wazuh si se usa. Fijar digest verificado de la imagen base por arquitectura y documentar procedencia de paquetes. No inventar versiones ni declarar compilaciones reproducibles bit a bit. Revisar CVE aplicables a versiones reales antes del lanzamiento.
-
 
 ## Artefactos distribuidos
 
