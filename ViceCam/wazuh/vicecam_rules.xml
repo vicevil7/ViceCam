@@ -1,0 +1,91 @@
+<group name="vicecam,">
+  <rule id="110420" level="0">
+    <decoded_as>json</decoded_as>
+    <field name="app" type="pcre2">^vicecam$</field>
+    <field name="schema" type="pcre2">^1$</field>
+    <field name="component" type="pcre2">^mobile$</field>
+    <description>ViceCam: evento estructurado de auditoria movil</description>
+  </rule>
+  <rule id="110436" level="0">
+    <decoded_as>vicecam_mobile_json</decoded_as>
+    <field name="app" type="pcre2">^vicecam$</field>
+    <field name="schema" type="pcre2">^1$</field>
+    <field name="component" type="pcre2">^mobile$</field>
+    <description>ViceCam: evento estructurado de auditoria movil</description>
+  </rule>
+  <rule id="110421" level="3">
+    <if_sid>110420,110436</if_sid>
+    <field name="event" type="pcre2">^service_started$</field>
+    <description>ViceCam: Servicio iniciado</description>
+  </rule>
+  <rule id="110422" level="3">
+    <if_sid>110420,110436</if_sid>
+    <field name="event" type="pcre2">^login_success$</field>
+    <description>ViceCam: Autenticacion correcta</description>
+  </rule>
+  <rule id="110423" level="5">
+    <if_sid>110420,110436</if_sid>
+    <field name="event" type="pcre2">^login_failure$</field>
+    <description>ViceCam: Autenticacion fallida</description>
+  </rule>
+  <rule id="110424" level="10">
+    <if_sid>110420,110436</if_sid>
+    <field name="event" type="pcre2">^login_throttled$</field>
+    <description>ViceCam: Limitacion de intentos de autenticacion</description>
+  </rule>
+  <rule id="110425" level="7">
+    <if_sid>110420,110436</if_sid>
+    <field name="event" type="pcre2">^access_denied$</field>
+    <description>ViceCam: Acceso rechazado</description>
+  </rule>
+  <rule id="110426" level="3">
+    <if_sid>110420,110436</if_sid>
+    <field name="event" type="pcre2">^logout$</field>
+    <description>ViceCam: Sesion cerrada</description>
+  </rule>
+  <rule id="110427" level="3">
+    <if_sid>110420,110436</if_sid>
+    <field name="event" type="pcre2">^credentials_forgotten$</field>
+    <description>ViceCam: Credenciales temporales olvidadas</description>
+  </rule>
+  <rule id="110428" level="3">
+    <if_sid>110420,110436</if_sid>
+    <field name="event" type="pcre2">^live_started$</field>
+    <description>ViceCam: Directo iniciado</description>
+  </rule>
+  <rule id="110429" level="3">
+    <if_sid>110420,110436</if_sid>
+    <field name="event" type="pcre2">^history_search$</field>
+    <description>ViceCam: Consulta historica</description>
+  </rule>
+  <rule id="110430" level="3">
+    <if_sid>110420,110436</if_sid>
+    <field name="event" type="pcre2">^history_started$</field>
+    <description>ViceCam: Reproduccion historica iniciada</description>
+  </rule>
+  <rule id="110431" level="3">
+    <if_sid>110420,110436</if_sid>
+    <field name="event" type="pcre2">^download_sent$</field>
+    <description>ViceCam: Transferencia de grabacion enviada</description>
+  </rule>
+  <rule id="110432" level="5">
+    <if_sid>110420,110436</if_sid>
+    <field name="event" type="pcre2">^download_failed$</field>
+    <description>ViceCam: Descarga fallida</description>
+  </rule>
+  <rule id="110433" level="10">
+    <if_sid>110420,110436</if_sid>
+    <field name="event" type="pcre2">^download_invalid$</field>
+    <description>ViceCam: Grabacion invalida o truncada</description>
+  </rule>
+  <rule id="110434" level="5">
+    <if_sid>110420,110436</if_sid>
+    <field name="event" type="pcre2">^stream_error$</field>
+    <description>ViceCam: Error de transmision</description>
+  </rule>
+  <rule id="110435" level="5">
+    <if_sid>110420,110436</if_sid>
+    <field name="event" type="pcre2">^history_error$</field>
+    <description>ViceCam: Error de historial</description>
+  </rule>
+</group>
