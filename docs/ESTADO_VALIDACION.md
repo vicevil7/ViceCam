@@ -1,17 +1,17 @@
 # Estado de validación — 0.1.0-alpha.1
 
-Fecha de preparación: 2026-12-06. Alcance: edición comunitaria experimental; no es una certificación de seguridad ni una validación para producción.
+Fecha de preparación: 2026-12-06. Alcance: edición comunitaria experimental. Restricciones: no valida para producción, sin las pruebas de validación necesarias, realizadas en el entorno de instalación.
 
 | Control | Resultado | Alcance |
 |---|---|---|
-| Pruebas automatizadas | 17/17 OK | Ejecutadas offline; sin cámaras ni servicios remotos. |
+| Pruebas automatizadas | 17/17 OK | Ejecutadas offline, sin cámaras ni servicios remotos. |
 | Compilación Python | OK | `compileall` sobre módulos de servidor, móvil, gateway, instaladores y pruebas. |
 | Windows | OK offline | Se informó compilación C#, autotest de historial y prueba DPAPI sintética; no se ejecutó el instalador completo. |
-| HTTP Linux | 11/11 según registro de preparación | Pruebas locales con datos ficticios; no equivalen a despliegue Docker/systemd. |
-| Ubuntu limpio | NO EJECUTADO | Se omitió para no interferir con la instalación doméstica ni crear otra VM. |
-| SSH y HTTPS | NO PROBADO extremo a extremo en este candidato | El funcionamiento del despliegue original no certifica el candidato adaptado. |
+| HTTP Linux | 11/11 según registro de preparación | Pruebas locales con datos ficticios, no equivalentes para despliegue Docker/systemd. |
+| Ubuntu limpio | NO EJECUTADO | Se omitió para no interferir con la instalación doméstica funcional. |
+| SSH y HTTPS | NO PROBADO extremo a extremo con esta edición pública  | El funcionamiento optimo del despliegue  original si esta validado y funcionando en entorno local. |
 | Cámaras y vídeo | NO PROBADO en este candidato | Compatibilidad del protocolo limitada al hardware/firmware documentado. |
-| Wazuh | NO PROBADO en instalación limpia | Reglas y decoder incluidos; instalación manual y validación pendientes. |
+| Wazuh | NO PROBADO en instalación limpia | Reglas y decoder incluidos con instalación manual y validación pendientes. |
 | Dependencias | PARCIAL | Falta registrar versiones exactas, digest de imagen, CVE y configuración del build FFmpeg. |
 | Licencia | MIT aprobada para código propio | No cubre dependencias ni material ajeno; procedencia/titularidad de cada contribución debe confirmarse. |
 
