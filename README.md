@@ -1,6 +1,6 @@
 # ViceCam
 
-ViceCam es una aplicación autoalojada para visualizar cuatro canales de un NVR compatible y una cámara TP-Link Tapo desde Windows y un navegador móvil. El acceso remoto está pensado para una red privada mediante **Tailscale Serve** con cifrado TLS, incluyendo opcional una integración con SIEM - Wazuh.
+ViceCam es una aplicación autoalojada en servidor propio local, para visualizar cuatro canales de un NVR compatible y una cámara TP-Link Tapo desde Windows y un navegador móvil. El acceso remoto está pensado para una red privada mediante **Tailscale Serve** con cifrado TLS, incluyendo opcional una integración con SIEM - Wazuh.
 
 > **Estado importante:** esta edición publica no ha sido probada desde cero en una instalación completa en Ubuntu, verificándose mediante pruebas automatizadas, compilación Windows offline y pruebas HTTP/s locales, pero no se ha validado extremo a extremo el despliegue con cámaras, SSH, HTTPS y Wazuh. Leer [`docs/ESTADO_VALIDACION.md`](docs/ESTADO_VALIDACION.md).
 
