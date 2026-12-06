@@ -1,0 +1,8 @@
+secrets/
+site.json
+.env
+__pycache__/
+*.pyc
+*.log
+*.flv
+*.mp4

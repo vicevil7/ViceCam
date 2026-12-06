@@ -70,7 +70,7 @@ Do not upload `site.json`, `auth.json`, SSH keys, control keys, DPAPI-protected 
 
 The included examples use fictitious values.
 
-Read [`SECURITY.md`](SECURITY.md) and [`SUPPORT.md`](SUPPORT.md).
+Read [`SECURITY.md`](SECURITY.md).
 
 ## License
 

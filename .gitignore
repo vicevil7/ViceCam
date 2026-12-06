@@ -1,0 +1,17 @@
+site.json
+auth.json
+.env
+secrets/
+*.key
+*.pem
+*.dpapi.json
+id_ed25519*
+known_hosts*
+*.log
+*.flv
+*.mp4
+*.ts
+*.exe
+__pycache__/
+*.pyc
+.venv/
