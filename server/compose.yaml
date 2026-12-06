@@ -1,0 +1,27 @@
+services:
+  server:
+    build: .
+    image: vicecam/server:0.1.0-public-review
+    restart: unless-stopped
+    user: "0:0"
+    ports:
+      - "127.0.0.1:18764:18764"
+      - "127.0.0.1:18765:18765"
+      - "127.0.0.1:18766:18766"
+      - "127.0.0.1:18767:18767"
+      - "127.0.0.1:18768:18768"
+      - "127.0.0.1:18769:18769"
+    volumes:
+      - ./secrets/control.key:/run/vicecam/control.key:ro
+      - ./site.json:/run/vicecam/site.json:ro
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 64
+    mem_limit: 256m
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:18764/health',timeout=3).close()"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
