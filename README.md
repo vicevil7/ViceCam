@@ -59,7 +59,7 @@ Los ejemplos no contienen IP privadas operativas y no son válidos hasta complet
 
 ## Privacidad y seguridad
 
-No subas archivos `site.json`, `auth.json`, claves SSH, claves de control, credenciales DPAPI, logs sin sanear, grabaciones ni capturas que muestren IP o dominios privados. Los ejemplos incluidos usan valores ficticios. Lee [`SECURITY.md`](SECURITY.md) y [`SUPPORT.md`](SUPPORT.md).
+No subas archivos `site.json`, `auth.json`, claves SSH, claves de control, credenciales DPAPI, logs sin sanear, grabaciones ni capturas que muestren IP o dominios privados. Los ejemplos incluidos usan valores ficticios. Lee [`SECURITY.md`](SECURITY.md)
 
 ## Licencia
 
