@@ -1,7 +1,0 @@
-{
-  "nvr_host": "REPLACE_WITH_PRIVATE_IPV4",
-  "nvr_user": "REPLACE_WITH_READ_ONLY_NVR_USER",
-  "tapo_host": "REPLACE_WITH_PRIVATE_IPV4",
-  "tapo_user": "REPLACE_WITH_READ_ONLY_TAPO_USER",
-  "https_host": "replace-me.example.ts.net"
-}

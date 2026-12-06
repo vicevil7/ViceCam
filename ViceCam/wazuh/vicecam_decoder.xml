@@ -1,5 +1,0 @@
-<decoder name="vicecam_mobile_json">
-  <program_name type="pcre2">^(?:python(?:3(?:\.\d+)?)?|vicecam-mobile|mobile\.py)$</program_name>
-  <prematch type="pcre2">^\s*\{\s*"app"\s*:\s*"vicecam"\s*,\s*"schema"\s*:\s*1\s*,\s*"component"\s*:\s*"mobile"\s*,</prematch>
-  <plugin_decoder>JSON_Decoder</plugin_decoder>
-</decoder>

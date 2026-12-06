@@ -1,6 +1,0 @@
-{
-  "ssh_user": "vicecam-public",
-  "ssh_host": "replace-me.local",
-  "https_host": "replace-me.example.ts.net",
-  "tapo_user": "replace_me"
-}
