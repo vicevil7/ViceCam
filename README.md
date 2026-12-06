@@ -4,7 +4,7 @@ ViceCam es una aplicación autoalojada para visualizar cuatro canales de un NVR 
 
 > **Estado importante:** esta edición publica no ha sido probada desde cero en una instalación completa en Ubuntu, verificándose mediante pruebas automatizadas, compilación Windows offline y pruebas HTTP/s locales, pero no se ha validado extremo a extremo el despliegue con cámaras, SSH, HTTPS y Wazuh. Leer [`docs/ESTADO_VALIDACION.md`](docs/ESTADO_VALIDACION.md).
 
-[English overview](README_EN.md) · [Instalación](docs/INSTALACION.md) · [Seguridad](SECURITY.md) · [Estado de validación](docs/ESTADO_VALIDACION.md) · [Plan de publicación](docs/PLAN_PUBLICACION.md)
+[English overview](README_EN.md) · [Instalación](docs/INSTALACION.md) · [Seguridad](SECURITY.md) · [Estado de validación](docs/ESTADO_VALIDACION.md)
 
 ## Funciones
 
